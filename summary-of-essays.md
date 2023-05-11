@@ -1,0 +1,8 @@
+# lesson 3 indoor pollution
+A research done at the university of Texas has shown that staying indoor may actually be more harmful to one's health than being outdoors even in smoggy cities. The research shows that the chemicals added to our local water supply to kill harmful bacteria can have unwanted side effects. these additives are released from water by daily actions like water running out of faucets, and as water is agitated, these chemicals are released into the air and the breathed in. once inside our bodies, they start to affect our health adversely.
+
+the resources of pollution are variety. activities at home as burning of propane, cooking oil, or even candle release carbon monoxide and particulates such as soot. the soot has been proven as harmful to health. meanwhile, new bugs, clothing give off that "new smell" which is a sure sign of chemicals. New purchased telephones or newly applied paint in the office release polluting chemicals, too.  what worst is there often have inadequate ventilation at offices and homes, the chemicals can build up to become health nuisances.
+
+So, these facts suggest that, at a minimum, proper airing of newly purchased goods with an obvious chemicals smell is a wise precaution. and home and office windows should be opened during good weather to allow a flushing of stale air.
+
+but the research of indoor pollution still in progress and we are not clearly and completely understand the effects of our new technological environment.
