@@ -23,10 +23,37 @@ people enjoy pizza because of different reasons, it is delicious, it is inexpens
 well, with so many advantages, enjoy your pizza- the world famous food.
 
 
+# lesson 5 Hot Animals
+Chameleon, one of nature's most strangest animal, which caught the eye of the world's public to become a favorite or "hot" animal. Chameleon, means "lion on the ground" in ancient Greek, but most of time they are in trees and totally doesn't look like a lion. Chameleon are found only in the tropical forests and jungles of the old world.
+
+# Lesson 6 table manners in Anglo-America
+steer you through the rocks and reefs of Anglo-American
+
+* understand what kind of occasion you will be attending before you plan for a pleasant evening
+a stuff, formal dinners? or just a ‘fun evening".
+* if you are invited to a formal dinner, well, keeping these two simple tips in mind
+1. you are guest and that you are a foreigner, and you are wanted by host
+2. you will be very forgiving of you unintentionally do or say something which would otherwise offend them.
+
+* before arriving at your host's home, you may want to make sure those things
+1. Never be early, be a few minutes late, about five or ten minutes, but do not be more than 20 mins.
+2. gift is not always necessary in most informal gatherings. if you like, you can bring some fruit or sweets, or, especially of there is a hostess, some flowers. Do not bring alcoholic.
+3. DO not spend a lot of money and never give money.
+4. wear comfortable clothing.
+
+* for more formal affairs, you will probably be told what to wear, such as formal dress requested, that would means a tie and jacket or tuxedo for gents and an evening gown for the ladies.
+gifts are seldom appropriate for these affairs.
+but for wedding reception, gifts are more customary than cash.
+
+* you host in his home will usually motion you where to sit
+* there is no harm in checking with your neighbor to see what implement he is using.
+* it is customary to ask others to pass dishes to you for self-serving.
+again, do not hesitate to ask others for information or advice, they are usually pleased to help you.
+
+and the most important piece of advice is this: enjoy yourself.
 
 
-
-
+ 
 
 
 
