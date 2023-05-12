@@ -52,13 +52,24 @@ again, do not hesitate to ask others for information or advice, they are usually
 
 and the most important piece of advice is this: enjoy yourself.
 
+# Ireland's contribution to English
 
+less people known that English is also the mother tongue of the Republic of Ireland, and Irish have made contributions to the English language in both its Lexicon and literature which can be considered second to none
  
+Ireland is a relatively small country with never more than four million people throughout its long history. but virtually every aspect of English literature has been graced by the writing of the Irish since many great English writers were indeed born and often raised in Ireland. these man's contributions to the English language and to western thought in general are immeasurable. here is a review of two of these writer's major works will reveal why.
 
+Jonathan Swift and George Bemard Shaw
 
+# why Is basketball so popular
+basketball has increased in popularity so quickly over the past 30 years than any other sports. and the secret of its success lies in three particular sources: the celebrities and game; commercial sponsorship of those players and the game itself; and the mushrooming of crowded, urban environments around the world.
 
+all sports have their heroes, but the international superstar of basketball do not solely due to these man's talents and contributions, but largely relay on the basketball leagues' owners and sponsors.
 
+the basketball league owners making alliances with the commercial sponsors of athletic equipment. and today, basketball is a billion-dollar business.
 
+however, the double increase of the amount of fans and players is because of the amount of adverting. city governments are far more likely to construct basketball courts than baseball diamonds or soccer fields as land becoming more expensive in ever more crowded cities, and as the basketball equipment is minimal and inexpensive. 
+
+we live in a fast-changing world, and basketball's quick pace and dynamic plays are a reflection of this tend.
 
 
 
