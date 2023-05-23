@@ -80,10 +80,10 @@ on the one side of the debate are those who point out that webcams offer more re
 
 others are not so sure. Every technology cuts both ways. Even fire can cook food as it can burn our flash. Railroads gave us faster and more convenient transportation as they simultaneously signaled the death knell of many species of migratory animals as well as served up noise and air pollution. Nuclear energy gives millions heat, light, and power just as it creates unwanted radioactive side effects. seemingly harmless technologies such as telecommunications also have their dark side.
 
-opponents of webcams note that the sleazy, commercial instinct 
+opponents of webcams note that the sleazy, commercial instinct of some people is unleashed with the offering of for-pay viewing of certain starlets or other celebrities' home lives, which most people prefer to think of as their "private" life. perhaps not much longer. in some controversial cases, webcams have been mounted in public installations such as washrooms so that voyeurs may watch the intimate going-on of anonymous people. even more sinister is the capacity for the new technology to be used in both economic espionage and "good old" state-to-state spying. Webcams mounted surreptitiously in business offices or factories can reveal on-screen "secrets" from those unaware that they are being bugged. with microelectronics technology reducing the size of telecommunication devices, this is no paranoid fantasy any longer.
 
 
-
+the human mind is as devious as the many progressive devices it produces. No matter what technology mankind develops in the future, we can be sure that it will offer an opportunity to exercise the dark side of our potential. On balance, we must move forward and allow these new technologies. only by practicing them - for good or bad - can we realize our human potential. On balance, too, despite the horrific deadly or sinister potential in technology, the world offers a more productive, comfortable, and progressive environment today than in our previous low-tech centuries. At the end of the day, it is not our technology that we must learn to control so much as ourselves. 
 
 
 
