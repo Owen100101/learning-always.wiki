@@ -71,8 +71,16 @@ however, the double increase of the amount of fans and players is because of the
 
 we live in a fast-changing world, and basketball's quick pace and dynamic plays are a reflection of this tend.
 
+# Webcams Electronics tool or the end of privacy
+
+the word WEBCAM is a compound word formed from two abbreviations, Web from the world wide Web and the Cam from camera. Webcams are cameras which are situated at various places and linked to the World Wide Web. They allow 23-hour viewing of a wide array of places and activities around the world. They can be as educational as they are fascinating, entertaining as they are eye-opening. Not everyone raves about this new technology, however. Some cite sinister(邪恶分子) implications in a technology that can unobtrusively spy on our going-on without our permission. Others note that with rapid increases in telephotography and the science of acoustics, the days of privacy are numbered. anyone can mount a webcam with telephoto lens and microphone, aim it at his neighbor's living room or bedroom, and then broadcast one's private life to the whole world. A script for the next sci-fi(科幻) film, or a current reality? are these doomsayers overreacting, or is their charge legitimate?
+
+on the one side of the debate are those who point out that webcams offer more real advantages than supposed disadvantages. They cite numerous websites on which people can observe the world around them for educational or aesthetic purposes. Today on can watch urban scenes like cite streets and squares or even haunted houses! Nature lovers can revel in the undetectable webcamsting of bats, sharks, and penguins at various sites around the world. Most educators, parents, and politicians would agree that these websites allow for a better understanding of both the human and natural environments in the world we all live in. Certainly, they would say, Webcams provide an invaluable service and should not be restricted.
 
 
+others are not so sure. Every technology cuts both ways. Even fire can cook food as it can burn our flash. Railroads gave us faster and more convenient transportation as they simultaneously signaled the death knell of many species of migratory animals as well as served up noise and air pollution. Nuclear energy gives millions heat, light, and power just as it creates unwanted radioactive side effects. seemingly harmless technologies such as telecommunications also have their dark side.
+
+opponents of webcams note that the sleazy, commercial instinct 
 
 
 
